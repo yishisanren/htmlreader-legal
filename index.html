@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML 轻阅 · Legal</title>
+<style>
+:root {
+  --color-coral: #D97757;
+  --color-ochre: #B8542A;
+  --color-ink: #2C2825;
+  --color-beige-1: #F5F1EA;
+  --color-beige-2: #EAE4D8;
+  --color-beige-3: #DCD3C0;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { font-size: 16px; }
+body {
+  font-family: 'Georgia', 'Times New Roman', 'Songti SC', 'STSong', serif;
+  background: var(--color-beige-1);
+  color: var(--color-ink);
+  line-height: 1.7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 1.5rem;
+}
+.container { max-width: 560px; width: 100%; text-align: center; }
+.logo {
+  font-size: 0.875rem;
+  letter-spacing: 0.2em;
+  color: var(--color-ochre);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+.brand {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+  color: var(--color-ink);
+}
+.brand .tag-bracket { color: rgba(44, 40, 37, 0.35); }
+.subtitle {
+  font-size: 0.95rem;
+  color: rgba(44, 40, 37, 0.6);
+  margin-bottom: 3rem;
+}
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 3rem;
+}
+.link-card {
+  display: block;
+  padding: 1.25rem 1.5rem;
+  background: white;
+  border: 1px solid var(--color-beige-3);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--color-ink);
+  transition: all 0.2s ease;
+  text-align: left;
+}
+.link-card:hover {
+  border-color: var(--color-coral);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(217, 119, 87, 0.12);
+}
+.link-card-title {
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-bottom: 0.25rem;
+}
+.link-card-desc {
+  font-size: 0.875rem;
+  color: rgba(44, 40, 37, 0.6);
+}
+.footer {
+  font-size: 0.8rem;
+  color: rgba(44, 40, 37, 0.45);
+  border-top: 1px solid var(--color-beige-3);
+  padding-top: 2rem;
+  margin-top: 2rem;
+  width: 100%;
+}
+.est { letter-spacing: 0.15em; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="logo">HTML · READER</div>
+  <h1 class="brand"><span class="tag-bracket">&lt;</span>h1<span class="tag-bracket">&gt;</span> 轻阅</h1>
+  <p class="subtitle">Legal &amp; Privacy</p>
+
+  <div class="links">
+    <a href="privacy.html" class="link-card">
+      <div class="link-card-title">隐私政策 · Privacy Policy</div>
+      <div class="link-card-desc">中文版 · Chinese</div>
+    </a>
+    <a href="privacy-en.html" class="link-card">
+      <div class="link-card-title">Privacy Policy</div>
+      <div class="link-card-desc">English version</div>
+    </a>
+    <a href="support.html" class="link-card">
+      <div class="link-card-title">支持 · Support</div>
+      <div class="link-card-desc">联系方式 · Contact &amp; FAQ</div>
+    </a>
+    <a href="terms.html" class="link-card">
+      <div class="link-card-title">使用条款 · Terms of Use</div>
+      <div class="link-card-desc">标准 Apple EULA + 补充条款</div>
+    </a>
+  </div>
+
+  <div class="footer">
+    <div class="est">EST · 2026</div>
+    <div style="margin-top: 0.5rem;">© 2026 Weiwei Zhang · All rights reserved</div>
+  </div>
+</div>
+</body>
+</html>
